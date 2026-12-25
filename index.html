@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAB Calibration Dashboard</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e9e3dc">
+<meta name="apple-mobile-web-app-title" content="LAB">
+<script>
+// แดชบอร์ดส่งข้อความนี้มาเมื่อเปิดในกรอบได้ ถ้าไม่ส่งมา หน้านี้จะคงปุ่มเปิดแดชบอร์ดไว้
+addEventListener('message', function (e) {
+  if (e.data === 'lab-dashboard-ready' && /^https:\/\/[a-z0-9.-]+\.googleusercontent\.com$/.test(e.origin)) {
+    document.body.classList.add('ready');
+  }
+});
+</script>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#e9e3dc;color:#1a1a1a;font:400 16px/1.6 Sarabun,system-ui,sans-serif}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;visibility:hidden}
+main{position:relative;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:24px;text-align:center;background:#e9e3dc}
+main img{width:112px;height:112px;margin-bottom:12px}
+h1{font-size:28px;font-weight:700;line-height:1.3;margin:0}
+p{margin:0;color:#5c5650}
+a{margin-top:20px;padding:12px 28px;border-radius:999px;background:#1a1a1a;color:#fff;font-weight:600;text-decoration:none}
+a:hover{background:#3a3632}
+a:focus-visible{outline:3px solid #f2672e;outline-offset:3px}
+.ready iframe{visibility:visible}
+.ready main{display:none}
+</style>
+</head>
+<body>
+<iframe id="app" title="LAB Calibration Dashboard" src="https://script.google.com/macros/s/AKfycbyHriaqo694cM8_HXZARdtLjUV3HN5Hc2dYNW7T46wd-ZLYE9H28ntaukyKVS93YC652w/exec"></iframe>
+<main>
+  <img src="icon.svg" alt="">
+  <h1>LAB Calibration Dashboard</h1>
+  <p>แผนสอบเทียบเครื่องมือ LAB</p>
+  <a href="https://script.google.com/macros/s/AKfycbyHriaqo694cM8_HXZARdtLjUV3HN5Hc2dYNW7T46wd-ZLYE9H28ntaukyKVS93YC652w/exec">เปิดแดชบอร์ด</a>
+</main>
+</body>
+</html>
